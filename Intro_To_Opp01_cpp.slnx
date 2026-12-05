@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Incaplucation02OPP/Incaplucation02OPP.vcxproj" Id="adc445f5-6672-42e5-85dd-2a6730340762" />
+  <Project Path="IntroToOpp01/IntroToOpp01.vcxproj" Id="64eba2cd-99cf-4af5-90bc-2cb1eb807ff6" />
+</Solution>
