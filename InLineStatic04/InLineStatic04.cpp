@@ -106,7 +106,7 @@ public:
 	}
 	
 	Abonent(string name, string surname, string lastname, string homenumber, string citynumber, string mobilenumber, int day, int month, int year, int age)
-	{
+	{ 
 		this->nsl.name = name;
 		this->nsl.surname = surname;
 		this->nsl.lastname = lastname;
